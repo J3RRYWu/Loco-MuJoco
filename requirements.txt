@@ -1,0 +1,5 @@
+casadi==3.7.2
+matplotlib==3.11.0
+mujoco==3.10.0
+numpy==2.4.6
+scipy==1.17.1

@@ -1,0 +1,18 @@
+# --- Python environments & downloaded tools (hundreds of MB — never upload) ---
+.venv/
+.mamba/
+.tools/
+
+# --- Python caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- OpenSim runtime log (regenerated on each run) ---
+opensim.log
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
